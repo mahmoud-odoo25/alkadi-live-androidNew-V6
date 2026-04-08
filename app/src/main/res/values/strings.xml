@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Al-Kadi Live</string>
+    <string name="powered_by">Powered by
+Al-Kadi Commerce &amp; Industry Co.</string>
+    <string name="powered_by_line1">Powered by</string>
+    <string name="powered_by_line2">Al-Kadi Commerce &amp; Industry Co.</string>
+    <string name="server_url_title">Odoo Server URL</string>
+    <string name="server_url_message">Enter your Odoo server URL.</string>
+    <string name="save_reload">Save &amp; Reload</string>
+    <string name="reset_default">Reset Default</string>
+    <string name="loading">Loading…</string>
+    <string name="search_title">Find in page</string>
+    <string name="search_message">Search the current screen for a module name or text.</string>
+    <string name="search_hint">Type here</string>
+    <string name="search_find">Find</string>
+    <string name="search_next">Next</string>
+    <string name="search_previous">Previous</string>
+    <string name="refresh">Refresh</string>
+</resources>
